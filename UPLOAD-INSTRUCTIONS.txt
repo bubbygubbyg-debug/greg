@@ -1,0 +1,8 @@
+UPLOAD TO YOUR EXISTING pablo REPOSITORY
+1. Download and extract this ZIP on your computer.
+2. Open your pablo GitHub repository.
+3. Replace the old project files with the contents of this folder.
+4. Keep the .github folder (it contains the Gradle 8.8 workflow).
+5. Commit the changes, then open Actions to watch the build.
+
+Important: upload the CONTENTS of this folder, not the outer folder itself.

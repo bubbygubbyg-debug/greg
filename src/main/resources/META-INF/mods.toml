@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="scorchingstar"
+version="1.0.0"
+displayName="Scorching Star"
+description='''
+A fiery star charm that activates from the offhand at critical health.
+'''
+
+[[dependencies.scorchingstar]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.scorchingstar]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
